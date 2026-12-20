@@ -15,7 +15,7 @@ python -m pip install -r requirements.txt
 mkdir -p data
 ```
 
-2. Скопируйте предоставленные организатором файлы в `data/train.csv` и `data/test.csv`. Данные доступны только участникам курса и в репозитории не хранятся.
+2. Скопируйте файлы в `data/train.csv` и `data/test.csv`. 
 3. Запустите обучение и прогнозирование.
 
 ```bash
