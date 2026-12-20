@@ -221,3 +221,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project datasets
+data/*
+!data/.gitkeep
+
+# Generated predictions
+submission*.csv
+
+# CatBoost artifacts
+catboost_info/
+
+# Trained models
+*.cbm
+*.pkl
+*.joblib
